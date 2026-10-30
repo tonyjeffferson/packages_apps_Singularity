@@ -3294,4 +3294,6 @@
     <string name="link_cleaner_clear_clipboard_title">Limpar área de transferência</string>
     <string name="link_cleaner_clipboard_cleared">Área de transferência limpa com sucesso</string>
     <string name="link_cleaner_footer">O tratamento de redirecionamentos fica desativado por padrão porque abre os links pela rede para descobrir o destino, o que pode levar alguns segundos.\n\nAlguns apps, como navegadores, usam seu próprio menu de seleção de texto. Nesses apps, copie o link e toque em Limpar link no pop-up da área de transferência, ou cole-o acima.</string>
+    <string name="unified_status_title">Status unificado</string>
+    <string name="unified_status_summary">Reúna bateria, Wi-Fi, rede móvel, Não Perturbe e modo avião em um único indicador de status</string>
 </resources>
